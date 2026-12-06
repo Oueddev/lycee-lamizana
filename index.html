@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lycée technique national Aboubacar Sangoulé Lamizana — Ouagadougou</title>
+<meta name="description" content="Lycée technique national Aboubacar Sangoulé Lamizana (LTN/ASL), ex Lycée technique de Ouagadougou : 15 filières techniques, 2 830 élèves, Zone du bois, Ouagadougou.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --indigo:#1b2a4a;
+  --indigo-2:#24365c;
+  --ochre:#d99a2b;
+  --ochre-soft:#f0c877;
+  --sand:#faf5ea;
+  --paper:#fffdf8;
+  --ink:#1f2430;
+  --muted:#5f6675;
+  --line:rgba(27,42,74,.12);
+  --radius:18px;
+  --shadow:0 18px 40px -22px rgba(27,42,74,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:'Source Serif 4',Georgia,serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.sans{font-family:'Space Grotesk',system-ui,sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(2.1rem,5.2vw,3.9rem);line-height:1.04;margin:0 0 1rem;font-weight:600}
+h2{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.1;margin:0 0 .8rem;font-weight:600}
+h3{font-size:1.12rem;margin:0 0 .4rem;font-weight:600}
+p{margin:0 0 1rem}
+a{color:inherit}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.kicker{font-family:'Space Grotesk',sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:600;color:var(--ochre)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.35rem;border-radius:999px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.95rem;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease;will-change:transform}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--ochre);color:#231a06;box-shadow:0 14px 28px -14px rgba(217,154,43,.8)}
+.btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+.btn-dark{background:var(--indigo);color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(27,42,74,.94);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(150deg,var(--ochre),#b97c12);display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;color:#2a1e04;font-size:.82rem;letter-spacing:.02em}
+.brand b{font-family:'Space Grotesk',sans-serif;font-size:.95rem;font-weight:600;display:block;line-height:1.15}
+.brand span{font-size:.72rem;opacity:.72;font-family:'Space Grotesk',sans-serif;letter-spacing:.04em}
+nav.links{display:flex;gap:1.35rem;font-family:'Space Grotesk',sans-serif;font-size:.9rem}
+nav.links a{text-decoration:none;opacity:.85}
+nav.links a:hover{opacity:1;color:var(--ochre-soft)}
+.nav .btn{padding:.6rem 1rem;font-size:.85rem}
+@media(max-width:860px){nav.links{display:none}}
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--indigo)}
+.hero-bg{position:absolute;inset:0;background-image:url('photo4.jpg');background-size:cover;background-position:center 40%;filter:saturate(.92)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,32,58,.95) 0%,rgba(20,32,58,.86) 45%,rgba(20,32,58,.45) 100%)}
+.hero-inner{position:relative;padding:5.5rem 0 4.5rem;max-width:720px}
+.hero p.lead{font-size:1.12rem;color:rgba(255,255,255,.86);max-width:34rem}
+.hero .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-family:'Space Grotesk',sans-serif;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;padding:.4rem .8rem;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);margin-bottom:1.4rem}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ochre)}
+.stats{background:var(--paper);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.9rem 0}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--indigo);line-height:1}
+.stat span{font-size:.86rem;color:var(--muted)}
+@media(max-width:720px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}}
+section{padding:4.5rem 0}
+.sec-head{max-width:640px;margin-bottom:2.4rem}
+.sec-head p{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.card .num{font-family:'Space Grotesk',sans-serif;color:var(--ochre);font-weight:700;font-size:.82rem;letter-spacing:.12em}
+.card p{font-size:.96rem;color:var(--muted);margin-bottom:0}
+.note{margin-top:1.6rem;font-size:.9rem;color:var(--muted);border-left:3px solid var(--ochre);padding-left:1rem;max-width:56rem}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:.9rem}
+.shot{position:relative;border-radius:14px;overflow:hidden;background:#e6dfd0;cursor:zoom-in;box-shadow:var(--shadow)}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.shot:hover img{transform:scale(1.04)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .9rem .8rem;background:linear-gradient(transparent,rgba(18,28,50,.85));color:#fff;font-family:'Space Grotesk',sans-serif;font-size:.78rem;line-height:1.35}
+.s1{grid-column:span 7;aspect-ratio:16/10}
+.s2{grid-column:span 5;aspect-ratio:4/3}
+.s3{grid-column:span 4;aspect-ratio:1/1}
+.s4{grid-column:span 4;aspect-ratio:1/1}
+.s5{grid-column:span 4;aspect-ratio:1/1}
+.s6{grid-column:span 6;aspect-ratio:16/10}
+.s7{grid-column:span 6;aspect-ratio:16/10}
+@media(max-width:760px){.s1,.s2,.s3,.s4,.s5,.s6,.s7{grid-column:span 12;aspect-ratio:16/11}}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:1fr;gap:2rem}}
+.split img{width:100%;border-radius:var(--radius);box-shadow:var(--shadow)}
+ul.clean{list-style:none;padding:0;margin:1.2rem 0 0}
+ul.clean li{padding:.75rem 0 .75rem 1.9rem;position:relative;border-top:1px solid var(--line);font-size:.98rem}
+ul.clean li:before{content:"";position:absolute;left:0;top:1.15rem;width:9px;height:9px;border-radius:3px;background:var(--ochre)}
+ul.clean li b{font-family:'Space Grotesk',sans-serif;font-weight:600}
+.dark{background:var(--indigo);color:#fff}
+.dark .sec-head p,.dark .card p{color:rgba(255,255,255,.72)}
+.dark .note{color:rgba(255,255,255,.7)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.step{border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1.5rem;background:rgba(255,255,255,.045)}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--ochre);color:#241a05;display:grid;place-items:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.9rem;margin-bottom:.9rem}
+.step h3{color:#fff}
+.step p{color:rgba(255,255,255,.72);font-size:.95rem;margin:0}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media(max-width:900px){.info{grid-template-columns:1fr}}
+.info .card b{display:block;font-family:'Space Grotesk',sans-serif;font-size:.76rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ochre);margin-bottom:.45rem}
+.info .card a{text-decoration:none}
+footer{background:#16233d;color:rgba(255,255,255,.62);padding:2.6rem 0;font-size:.82rem;font-family:'Space Grotesk',sans-serif;line-height:1.7}
+footer b{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);z-index:60;transition:transform .2s}
+.wa:hover{transform:scale(1.06)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.lightbox{position:fixed;inset:0;background:rgba(16,24,42,.94);display:none;align-items:center;justify-content:center;z-index:100;padding:2rem}
+.lightbox.on{display:flex}
+.lightbox img{max-width:94vw;max-height:86vh;border-radius:10px}
+.lightbox button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.credit{font-size:.74rem;color:var(--muted);margin-top:1rem}
+.dark .credit{color:rgba(255,255,255,.5)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark">LTN</span>
+      <span><b>Lycée technique national</b><span>Aboubacar Sangoulé Lamizana</span></span>
+    </a>
+    <nav class="links">
+      <a href="#lycee">Le lycée</a>
+      <a href="#filieres">Filières</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#vie">Vie scolaire</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-main" href="https://wa.me/22666583404?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20Lyc%C3%A9e%20technique%20national%20Sangoul%C3%A9%20Lamizana.">WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-inner">
+    <span class="badge"><span class="dot"></span>Zone du bois · Ouagadougou</span>
+    <h1>Former les mains<br>qui construisent<br>le Burkina.</h1>
+    <p class="lead">Le Lycée technique national Aboubacar Sangoulé Lamizana, ex Lycée technique de Ouagadougou, forme depuis 1953 les techniciens du pays : 15 filières, des ateliers équipés, 2 830 élèves.</p>
+    <div class="actions">
+      <a class="btn btn-main" href="#admission">Demander une inscription</a>
+      <a class="btn btn-ghost" href="#galerie">Voir le lycée en photos</a>
+    </div>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><b>2 830</b><span>élèves en formation</span></div>
+    <div class="stat"><b>330</b><span>agents et enseignants</span></div>
+    <div class="stat"><b>15</b><span>filières techniques</span></div>
+    <div class="stat"><b>1953</b><span>année de construction</span></div>
+  </div>
+</div>
+
+<section id="lycee">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="kicker">Le lycée</span>
+      <h2>Un établissement de référence pour l'enseignement technique</h2>
+      <p>Installé à la Zone du bois, le LTN/ASL est l'un des plus grands lycées techniques publics du Burkina Faso. Il descend du centre d'apprentissage de Ouagadougou et a occupé les locaux du lycée régional du Centre avant son transfert sur le site actuel.</p>
+      <p>Ses ateliers de fabrication mécanique, ses salles spécialisées et son encadrement en font une porte d'entrée reconnue vers les métiers de l'industrie, du bâtiment et de la maintenance.</p>
+      <ul class="clean">
+        <li><b>Coopération Burkina–Japon :</b> trois salles de classe, un bâtiment administratif et des équipements d'ateliers livrés en 2022.</li>
+        <li><b>Archives restaurées et numérisées</b>, machines de travaux pratiques renouvelées.</li>
+        <li><b>4,3 / 5</b> sur Google, sur 23 avis d'anciens et de parents.</li>
+      </ul>
+    </div>
+    <figure style="margin:0" class="reveal">
+      <img src="photo1.jpg" alt="Cour du lycée technique national Sangoulé Lamizana lors d'une visite officielle">
+      <figcaption class="credit">Visite de presse dans l'enceinte du lycée. Photo : Burkina24.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="filieres" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Les filières</span>
+      <h2>Quinze voies, un même exigence : le geste juste</h2>
+      <p>Le lycée prépare aux diplômes de l'enseignement technique et professionnel, du BEP au baccalauréat technique, avec une part importante d'atelier.</p>
+    </div>
+    <div class="grid3">
+      <article class="card reveal">
+        <span class="num">01</span>
+        <h3>Fabrication mécanique</h3>
+        <p>Usinage, tournage, fraisage. Les ateliers F1 et E ont reçu des machines neuves et des équipements informatiques dans le cadre du projet appuyé par le Japon.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">02</span>
+        <h3>Dessin-bâtiment</h3>
+        <p>Filière ouverte avec l'appui de la coopération japonaise : lecture de plans, dessin technique, préparation aux métiers du bâtiment.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">03</span>
+        <h3>Les autres spécialités</h3>
+        <p>Électricité, maintenance, construction et autres spécialités industrielles complètent l'offre, soit quinze filières au total.</p>
+      </article>
+    </div>
+    <p class="note">La liste détaillée des quinze filières et des conditions d'admission par série est à confirmer avec le secrétariat du lycée avant publication définitive.</p>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Galerie</span>
+      <h2>Le lycée, tel qu'il vit</h2>
+      <p>Bâtiments historiques, ateliers, cour, cérémonies : quelques images de l'établissement.</p>
+    </div>
+    <div class="gallery">
+      <figure class="shot s1 reveal" data-full="photo4.jpg"><img src="photo4.jpg" alt="Bâtiment de classes du lycée"><figcaption>Les bâtiments de classes, construits en 1953 et toujours en service</figcaption></figure>
+      <figure class="shot s2 reveal" data-full="photo6.jpg"><img src="photo6.jpg" alt="Élèves rassemblés dans la cour"><figcaption>Rassemblement des élèves dans la cour</figcaption></figure>
+      <figure class="shot s3 reveal" data-full="photo2.jpg"><img src="photo2.jpg" alt="Intérieur d'un réfectoire ou atelier"><figcaption>Le réfectoire, avant les travaux de la nouvelle cantine</figcaption></figure>
+      <figure class="shot s4 reveal" data-full="photo8.jpg"><img src="photo8.jpg" alt="Cour ombragée avec des élèves et des motos"><figcaption>La cour ombragée, point de rendez-vous entre les cours</figcaption></figure>
+      <figure class="shot s5 reveal" data-full="photo7.jpg"><img src="photo7.jpg" alt="Pose de la première pierre de la cantine"><figcaption>Première pierre de la cantine portée par l'amicale des anciens</figcaption></figure>
+      <figure class="shot s6 reveal" data-full="photo3.jpg"><img src="photo3.jpg" alt="Bâtiments du lycée en arrière-plan"><figcaption>Le site de la Zone du bois, en lisière de l'université</figcaption></figure>
+      <figure class="shot s7 reveal" data-full="photo1.jpg"><img src="photo1.jpg" alt="Visite officielle au lycée"><figcaption>Visite ministérielle auprès des élèves en encadrement civique</figcaption></figure>
+    </div>
+    <p class="credit">Photos : Burkina24, Journal du Faso, Live News Africa.</p>
+  </div>
+</section>
+
+<section id="vie" class="dark">
+  <div class="wrap split">
+    <figure style="margin:0" class="reveal">
+      <img src="photo2.jpg" alt="Intérieur du réfectoire du lycée">
+      <figcaption class="credit">Le réfectoire actuel, qui accueille une centaine d'élèves.</figcaption>
+    </figure>
+    <div class="reveal">
+      <span class="kicker">Vie scolaire</span>
+      <h2>Trois mille élèves, une cantine qui grandit</h2>
+      <p>Au-delà des salles de classe, le lycée vit au rythme de sa cantine, de sa salle polyvalente et de ses grands rassemblements.</p>
+      <ul class="clean" style="border-color:rgba(255,255,255,.14)">
+        <li><b>Nouvelle cantine :</b> 600 places, chantier porté par l'amicale des anciens élèves (2AE-LTO), gros œuvre achevé, finitions en cours.</li>
+        <li><b>Encadrement civique :</b> 1 598 élèves des classes intermédiaires engagés dans le programme d'immersion patriotique.</li>
+        <li><b>Salle polyvalente :</b> accueil des activités sportives et culturelles, notamment pendant les vacances.</li>
+        <li><b>Amicale des anciens :</b> une communauté active qui finance et suit les travaux au bénéfice des élèves.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="admission" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Inscription</span>
+      <h2>Comment rejoindre le lycée</h2>
+      <p>L'admission en classe de seconde technique se fait après la classe de troisième, selon l'orientation et les places disponibles par filière.</p>
+    </div>
+    <div class="grid3">
+      <article class="card reveal"><span class="num">Étape 1</span><h3>Se renseigner</h3><p>Écrire ou passer au secrétariat avec les bulletins des deux dernières années et le relevé du BEPC.</p></article>
+      <article class="card reveal"><span class="num">Étape 2</span><h3>Choisir sa filière</h3><p>La filière est confirmée selon les résultats, les aptitudes et le nombre de places ouvertes dans chaque spécialité.</p></article>
+      <article class="card reveal"><span class="num">Étape 3</span><h3>S'inscrire</h3><p>Constituer le dossier, régler les frais officiels au lycée et récupérer la liste des fournitures et tenues d'atelier.</p></article>
+    </div>
+    <div style="margin-top:2rem" class="reveal">
+      <a class="btn btn-dark" href="https://wa.me/22666583404?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20une%20inscription%20au%20Lyc%C3%A9e%20technique%20national%20Sangoul%C3%A9%20Lamizana.">Écrire au secrétariat sur WhatsApp</a>
+    </div>
+    <p class="note">Les frais d'inscription et les dates de rentrée sont ceux fixés par le ministère et le lycée : aucune somme n'est affichée ici sans confirmation officielle.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Contact</span>
+      <h2>Venir au lycée</h2>
+    </div>
+    <div class="info">
+      <div class="card reveal"><b>Adresse</b>Zone du bois, secteur 13<br>Ouagadougou, Burkina Faso</div>
+      <div class="card reveal"><b>Téléphone</b><a href="tel:+22666583404">66 58 34 04</a><br><a href="https://wa.me/22666583404">WhatsApp</a></div>
+      <div class="card reveal"><b>Secrétariat</b>Jours ouvrables<br>Matin et après-midi</div>
+    </div>
+    <div style="margin-top:2rem" class="reveal">
+      <a class="btn btn-dark" href="https://maps.google.com/?cid=7977518585896022549" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Maquette non officielle.</b> Page de démonstration préparée par Massoud Ouédraogo, développeur à Ouagadougou, à partir d'informations et de photos publiques. Elle n'est ni éditée ni validée par le Lycée technique national Aboubacar Sangoulé Lamizana.</p>
+    <p>Chiffres et faits : ministère de l'Enseignement secondaire, Journal du Faso (février 2026), Burkina24, Live News Africa, fiche Google du lycée. Photos : Burkina24, Journal du Faso, Live News Africa.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/22666583404?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20le%20Lyc%C3%A9e%20technique%20national%20Sangoul%C3%A9%20Lamizana." aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.5l-.4-.2-4.9 1 1-4.8-.3-.4c-1-1.6-1.6-3.4-1.6-5.3 0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10-9.8 10zm5.6-7.5c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2s-.8 1-1 1.2c-.2.2-.4.3-.7.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<div class="lightbox" id="lb"><button aria-label="Fermer">&times;</button><img alt="Photo agrandie"></div>
+
+<script>
+document.querySelectorAll('.shot').forEach(function(f){
+  f.addEventListener('click',function(){
+    var lb=document.getElementById('lb');
+    lb.querySelector('img').src=f.getAttribute('data-full');
+    lb.classList.add('on');
+  });
+});
+document.getElementById('lb').addEventListener('click',function(e){this.classList.remove('on');});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>

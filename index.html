@@ -71,6 +71,11 @@ section{padding:4.5rem 0}
 .card .num{font-family:'Space Grotesk',sans-serif;color:var(--ochre);font-weight:700;font-size:.82rem;letter-spacing:.12em}
 .card p{font-size:.96rem;color:var(--muted);margin-bottom:0}
 .note{margin-top:1.6rem;font-size:.9rem;color:var(--muted);border-left:3px solid var(--ochre);padding-left:1rem;max-width:56rem}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;padding:0 0 3.5rem}
+.strip figure{margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#e6dfd0}
+.strip img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.strip figure:hover img{transform:scale(1.05)}
+@media(max-width:760px){.strip{grid-template-columns:repeat(2,1fr)}}
 .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:.9rem}
 .shot{position:relative;border-radius:14px;overflow:hidden;background:#e6dfd0;cursor:zoom-in;box-shadow:var(--shadow)}
 .shot img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
@@ -160,6 +165,16 @@ footer b{color:#fff}
   </div>
 </div>
 
+</div>
+<div class="wrap">
+  <div class="strip reveal">
+    <figure><img src="photo9.jpg" alt="Élèves du lycée alignés dans la cour" loading="lazy"></figure>
+    <figure><img src="photo6.jpg" alt="Rassemblement des élèves" loading="lazy"></figure>
+    <figure><img src="photo10.jpg" alt="Pose de la première pierre de la cantine" loading="lazy"></figure>
+    <figure><img src="photo2.jpg" alt="Réfectoire du lycée" loading="lazy"></figure>
+  </div>
+</div>
+
 <section id="lycee">
   <div class="wrap split">
     <div class="reveal">
@@ -216,15 +231,19 @@ footer b{color:#fff}
       <p>Bâtiments historiques, ateliers, cour, cérémonies : quelques images de l'établissement.</p>
     </div>
     <div class="gallery">
-      <figure class="shot s1 reveal" data-full="photo4.jpg"><img src="photo4.jpg" alt="Bâtiment de classes du lycée"><figcaption>Les bâtiments de classes, construits en 1953 et toujours en service</figcaption></figure>
-      <figure class="shot s2 reveal" data-full="photo6.jpg"><img src="photo6.jpg" alt="Élèves rassemblés dans la cour"><figcaption>Rassemblement des élèves dans la cour</figcaption></figure>
-      <figure class="shot s3 reveal" data-full="photo2.jpg"><img src="photo2.jpg" alt="Intérieur d'un réfectoire ou atelier"><figcaption>Le réfectoire, avant les travaux de la nouvelle cantine</figcaption></figure>
-      <figure class="shot s4 reveal" data-full="photo8.jpg"><img src="photo8.jpg" alt="Cour ombragée avec des élèves et des motos"><figcaption>La cour ombragée, point de rendez-vous entre les cours</figcaption></figure>
-      <figure class="shot s5 reveal" data-full="photo7.jpg"><img src="photo7.jpg" alt="Pose de la première pierre de la cantine"><figcaption>Première pierre de la cantine portée par l'amicale des anciens</figcaption></figure>
-      <figure class="shot s6 reveal" data-full="photo3.jpg"><img src="photo3.jpg" alt="Bâtiments du lycée en arrière-plan"><figcaption>Le site de la Zone du bois, en lisière de l'université</figcaption></figure>
-      <figure class="shot s7 reveal" data-full="photo1.jpg"><img src="photo1.jpg" alt="Visite officielle au lycée"><figcaption>Visite ministérielle auprès des élèves en encadrement civique</figcaption></figure>
+      <figure class="shot s1 reveal" data-full="photo4.jpg"><img src="photo4.jpg" alt="Bâtiment de classes du lycée" loading="lazy"><figcaption>Les bâtiments de classes, construits en 1953 et toujours en service</figcaption></figure>
+      <figure class="shot s2 reveal" data-full="photo9.jpg"><img src="photo9.jpg" alt="Élèves et encadreurs dans la cour" loading="lazy"><figcaption>Élèves et encadreurs lors de la visite du ministre, février 2026</figcaption></figure>
+      <figure class="shot s3 reveal" data-full="photo6.jpg"><img src="photo6.jpg" alt="Rassemblement des élèves" loading="lazy"><figcaption>Rassemblement dans la cour</figcaption></figure>
+      <figure class="shot s4 reveal" data-full="photo2.jpg"><img src="photo2.jpg" alt="Intérieur du réfectoire" loading="lazy"><figcaption>Le réfectoire, avant la nouvelle cantine</figcaption></figure>
+      <figure class="shot s5 reveal" data-full="photo8.jpg"><img src="photo8.jpg" alt="Cour ombragée avec des motos" loading="lazy"><figcaption>La cour ombragée, entre deux cours</figcaption></figure>
+      <figure class="shot s6 reveal" data-full="photo10.jpg"><img src="photo10.jpg" alt="Pose de la première pierre de la cantine"><figcaption>Première pierre de la cantine, portée par les anciens élèves</figcaption></figure>
+      <figure class="shot s7 reveal" data-full="photo7.jpg"><img src="photo7.jpg" alt="Pose d'une pierre par les responsables"><figcaption>Le chantier de la cantine de 600 places</figcaption></figure>
+      <figure class="shot s8 reveal" data-full="photo3.jpg"><img src="photo3.jpg" alt="Bâtiments du lycée en arrière-plan"><figcaption>Le site de la Zone du bois, en lisière de l'université</figcaption></figure>
+      <figure class="shot s9 reveal" data-full="photo11.jpg"><img src="photo11.jpg" alt="Responsable interrogé par la presse"><figcaption>Point de presse devant les plans de la cantine</figcaption></figure>
+      <figure class="shot s10 reveal" data-full="photo12.jpg"><img src="photo12.jpg" alt="Présidente de l'amicale interrogée"><figcaption>La présidente de l'amicale des anciens (2AE-LTO)</figcaption></figure>
+      <figure class="shot s11 reveal" data-full="photo1.jpg"><img src="photo1.jpg" alt="Visite officielle au lycée"><figcaption>Visite ministérielle auprès des élèves en encadrement civique</figcaption></figure>
     </div>
-    <p class="credit">Photos : Burkina24, Journal du Faso, Live News Africa.</p>
+    <p class="credit">Photos : Burkina24, Minute.bf, Faso7, Faso-Actu, Live News Africa, Journal du Faso.</p>
   </div>
 </section>
 

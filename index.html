@@ -56,7 +56,9 @@ nav a:hover:after{width:100%}
 .burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:#fff;border-radius:10px;padding:8px 11px;font-size:16px}
 
 /* hero */
-.hero{padding:96px 0 48px;position:relative}
+.hero{padding:96px 0 48px;position:relative;overflow:hidden}
+.heroimg{position:absolute;inset:-8% 0 0 0;background:url(img/ecole_06.jpg) center/cover no-repeat;opacity:.26;filter:saturate(.85) contrast(1.05);mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.35) 62%,transparent 96%);z-index:0}
+.hero .wrap{position:relative;z-index:2}
 .kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#b8c6e6;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
 h1{font-size:clamp(2.4rem,5.6vw,4.3rem);line-height:1.04;font-weight:700;margin:26px 0 0;max-width:16ch}
@@ -190,9 +192,10 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted);font-s
 
 <main>
 <section class="hero">
+  <div class="heroimg" aria-hidden="true"></div>
   <div class="wrap">
     <span class="kicker"><span class="dot"></span>Enseignement technique public · Ouagadougou</span>
-    <h1>Former ceux qui <span class="grad">réseau­tent</span> le pays.</h1>
+    <h1>Former ceux qui <span class="grad">relient</span> le pays.</h1>
     <p class="lead">Du premier jour de sixième au Bac professionnel, le Lycée technique national Aboubacar Sangoulé Lamizana conduit ses élèves jusqu'à un métier. Une seule filière, choisie et assumée : Réseaux et maintenance informatique.</p>
     <div class="actions">
       <a class="btn primary" href="#inscription">Préparer une inscription</a>

@@ -1,0 +1,29 @@
+{
+ "name": "Lycée Wend-Puiré de Saaba",
+ "short_name": "Wend-Puiré",
+ "description": "Collège complet, second cycle général et filière Réseaux et maintenance informatique à Saaba, Ouagadougou.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#070b14",
+ "theme_color": "#070b14",
+ "icons": [
+  {
+   "src": "logo-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "logo.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "logo.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

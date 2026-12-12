@@ -176,6 +176,9 @@ footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted);font-s
 .aerial{margin-top:26px;border:1px dashed rgba(255,255,255,.18);border-radius:var(--r);min-height:230px;display:grid;place-items:center;text-align:center;padding:34px;background:radial-gradient(120% 120% at 50% 0%,rgba(75,225,255,.07),rgba(255,255,255,.015))}
 .aerial b{display:block;font-family:Sora;font-size:1.05rem;color:#e6ecfb;margin-bottom:6px}
 .aerial span{font-size:13.5px;color:var(--muted)}
+.aerial-fig{margin-top:26px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#0b0f18}
+.aerial-fig img{display:block;width:100%;height:auto}
+.aerial-fig figcaption{padding:12px 16px;font-size:13.5px;color:var(--muted)}
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:99;background:rgba(3,6,12,.94);backdrop-filter:blur(10px);display:none;place-items:center;padding:26px}
 .lb.on{display:grid}
@@ -400,9 +403,10 @@ section+section:before{content:"";position:absolute;top:0;left:50%;transform:tra
       <figure class="shot" data-i="31"><img loading="lazy" src="img/ecole_28.jpg" alt="Le terrain de sport — photo 28"><span class="zoom">Agrandir</span></figure>
       </div>
     </div>
-    <div class="aerial reveal">
-      <div><b>Vue aérienne des terrains</b><span>Prise de vue par drone en préparation : elle montrera le terrain de football, le handball et l’ensemble des espaces de jeu.</span></div>
-    </div>
+    <figure class="aerial-fig reveal">
+      <img loading="lazy" src="img/drone_terrains.jpg" alt="Vue aérienne des terrains du lycée : terrain de football en terre battue, buts, arbres et bâtiments">
+      <figcaption>Vue aérienne des terrains</figcaption>
+    </figure>
   </div>
 </section>
 
